@@ -31,3 +31,9 @@ build/
 
 ### VS Code ###
 .vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+!.env.example
